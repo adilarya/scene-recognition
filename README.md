@@ -46,19 +46,19 @@ label_classes, label_train, img_train, label_test, img_test = extract_dataset_in
 
 ---
 
-## 🖼️ Results
+## Results
 
 ### **Tiny Image + kNN**
 *(Confusion matrix)*  
-`Figure_1.png`
+![Confusion Matrix](results/Figure_1.png)
 
 ### **Bag-of-Words + kNN**
 *(Confusion matrix)*  
-`Figure_2.png`
+![Confusion Matrix](results/Figure_2.png)
 
 ### **Bag-of-Words + SVM**
 *(Confusion matrix)*  
-`Figure_3.png`
+![Confusion Matrix](results/Figure_3.png)
 
 Figures are included in the repo.
 
@@ -86,7 +86,7 @@ If no vocabulary file is found, the code will automatically call:
 vocab = build_visual_dictionary(...)
 ```
 
-⚠️ **Warning:**  
+**Warning:**  
 Building a vocabulary takes **~30 minutes** (default KMeans parameters: 300 iterations, n_init=10).
 
 ---
